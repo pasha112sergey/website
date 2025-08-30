@@ -1,0 +1,206 @@
+[debug] [2025-01-29T04:59:02.460Z] ----------------------------------------------------------------------
+[debug] [2025-01-29T04:59:02.463Z] Command:       /Users/sergeysafronov/.nvm/versions/node/v20.18.1/bin/node /Users/sergeysafronov/.nvm/versions/node/v20.18.1/bin/firebase init hosting
+[debug] [2025-01-29T04:59:02.463Z] CLI Version:   13.29.2
+[debug] [2025-01-29T04:59:02.463Z] Platform:      darwin
+[debug] [2025-01-29T04:59:02.463Z] Node Version:  v20.18.1
+[debug] [2025-01-29T04:59:02.463Z] Time:          Tue Jan 28 2025 23:59:02 GMT-0500 (Eastern Standard Time)
+[debug] [2025-01-29T04:59:02.464Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2025-01-29T04:59:02.468Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-01-29T04:59:02.469Z] > authorizing via signed-in user (sergey.safronov268@gmail.com)
+[info] 
+     ######## #### ########  ######## ########     ###     ######  ########
+     ##        ##  ##     ## ##       ##     ##  ##   ##  ##       ##
+     ######    ##  ########  ######   ########  #########  ######  ######
+     ##        ##  ##    ##  ##       ##     ## ##     ##       ## ##
+     ##       #### ##     ## ######## ########  ##     ##  ######  ########
+
+You're about to initialize a Firebase project in this directory:
+
+  /Users/sergeysafronov/Desktop/portfolio_website
+
+[info] 
+=== Project Setup
+[info] 
+[info] First, let's associate this project directory with a Firebase project.
+[info] You can create multiple project aliases by running firebase use --add, 
+[info] but for now we'll just set up a default project.
+[info] 
+[info] i  If you want to create a project in a Google Cloud organization or folder, please use "firebase projects:create" instead, and return to this command when you've created the project. 
+[debug] [2025-01-29T04:59:12.951Z] Checked if tokens are valid: true, expires at: 1738130252452
+[debug] [2025-01-29T04:59:12.952Z] Checked if tokens are valid: true, expires at: 1738130252452
+[debug] [2025-01-29T04:59:12.954Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects [none]
+[debug] [2025-01-29T04:59:12.955Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects {"projectId":"portfolio","name":"portfolio-website"}
+[debug] [2025-01-29T04:59:13.201Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects 409
+[debug] [2025-01-29T04:59:13.201Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects {"error":{"code":409,"message":"Requested entity already exists","status":"ALREADY_EXISTS"}}
+[debug] [2025-01-29T04:59:13.257Z] FirebaseError: Request to https://cloudresourcemanager.googleapis.com/v1/projects had HTTP Error: 409, Requested entity already exists
+    at responseToError (/Users/sergeysafronov/.nvm/versions/node/v20.18.1/lib/node_modules/firebase-tools/lib/responseToError.js:52:12)
+    at RetryOperation._fn (/Users/sergeysafronov/.nvm/versions/node/v20.18.1/lib/node_modules/firebase-tools/lib/apiv2.js:312:77)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+[error] 
+[error] Error: Failed to create project because there is already a project with ID portfolio. Please try again with a unique project ID.
+[debug] [2025-01-29T04:59:20.516Z] ----------------------------------------------------------------------
+[debug] [2025-01-29T04:59:20.518Z] Command:       /Users/sergeysafronov/.nvm/versions/node/v20.18.1/bin/node /Users/sergeysafronov/.nvm/versions/node/v20.18.1/bin/firebase init hosting
+[debug] [2025-01-29T04:59:20.518Z] CLI Version:   13.29.2
+[debug] [2025-01-29T04:59:20.518Z] Platform:      darwin
+[debug] [2025-01-29T04:59:20.519Z] Node Version:  v20.18.1
+[debug] [2025-01-29T04:59:20.519Z] Time:          Tue Jan 28 2025 23:59:20 GMT-0500 (Eastern Standard Time)
+[debug] [2025-01-29T04:59:20.519Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2025-01-29T04:59:20.523Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-01-29T04:59:20.524Z] > authorizing via signed-in user (sergey.safronov268@gmail.com)
+[info] 
+     ######## #### ########  ######## ########     ###     ######  ########
+     ##        ##  ##     ## ##       ##     ##  ##   ##  ##       ##
+     ######    ##  ########  ######   ########  #########  ######  ######
+     ##        ##  ##    ##  ##       ##     ## ##     ##       ## ##
+     ##       #### ##     ## ######## ########  ##     ##  ######  ########
+
+You're about to initialize a Firebase project in this directory:
+
+  /Users/sergeysafronov/Desktop/portfolio_website
+
+[info] 
+=== Project Setup
+[info] 
+[info] First, let's associate this project directory with a Firebase project.
+[info] You can create multiple project aliases by running firebase use --add, 
+[info] but for now we'll just set up a default project.
+[info] 
+[info] i  If you want to create a project in a Google Cloud organization or folder, please use "firebase projects:create" instead, and return to this command when you've created the project. 
+[debug] [2025-01-29T04:59:37.645Z] Checked if tokens are valid: true, expires at: 1738130252452
+[debug] [2025-01-29T04:59:37.646Z] Checked if tokens are valid: true, expires at: 1738130252452
+[debug] [2025-01-29T04:59:37.647Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects [none]
+[debug] [2025-01-29T04:59:37.648Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects {"projectId":"porfolio","name":"website"}
+[debug] [2025-01-29T04:59:37.903Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects 409
+[debug] [2025-01-29T04:59:37.903Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects {"error":{"code":409,"message":"Requested entity already exists","status":"ALREADY_EXISTS"}}
+[debug] [2025-01-29T04:59:37.966Z] FirebaseError: Request to https://cloudresourcemanager.googleapis.com/v1/projects had HTTP Error: 409, Requested entity already exists
+    at responseToError (/Users/sergeysafronov/.nvm/versions/node/v20.18.1/lib/node_modules/firebase-tools/lib/responseToError.js:52:12)
+    at RetryOperation._fn (/Users/sergeysafronov/.nvm/versions/node/v20.18.1/lib/node_modules/firebase-tools/lib/apiv2.js:312:77)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+[error] 
+[error] Error: Failed to create project because there is already a project with ID porfolio. Please try again with a unique project ID.
+[debug] [2025-01-29T05:00:00.110Z] ----------------------------------------------------------------------
+[debug] [2025-01-29T05:00:00.117Z] Command:       /Users/sergeysafronov/.nvm/versions/node/v20.18.1/bin/node /Users/sergeysafronov/.nvm/versions/node/v20.18.1/bin/firebase projects:create unique-portfolio-123
+[debug] [2025-01-29T05:00:00.118Z] CLI Version:   13.29.2
+[debug] [2025-01-29T05:00:00.118Z] Platform:      darwin
+[debug] [2025-01-29T05:00:00.118Z] Node Version:  v20.18.1
+[debug] [2025-01-29T05:00:00.118Z] Time:          Wed Jan 29 2025 00:00:00 GMT-0500 (Eastern Standard Time)
+[debug] [2025-01-29T05:00:00.118Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2025-01-29T05:00:00.123Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-01-29T05:00:00.123Z] > authorizing via signed-in user (sergey.safronov268@gmail.com)
+[debug] [2025-01-29T05:00:03.556Z] Checked if tokens are valid: true, expires at: 1738130252452
+[debug] [2025-01-29T05:00:03.556Z] Checked if tokens are valid: true, expires at: 1738130252452
+[debug] [2025-01-29T05:00:03.557Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects [none]
+[debug] [2025-01-29T05:00:03.558Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects {"projectId":"unique-portfolio-123","name":"portfolio"}
+[debug] [2025-01-29T05:00:03.854Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects 200
+[debug] [2025-01-29T05:00:03.855Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects {"name":"operations/cp.7661445791296502108"}
+[debug] [2025-01-29T05:00:03.856Z] Checked if tokens are valid: true, expires at: 1738130252452
+[debug] [2025-01-29T05:00:03.856Z] Checked if tokens are valid: true, expires at: 1738130252452
+[debug] [2025-01-29T05:00:03.856Z] >>> [apiv2][query] GET https://cloudresourcemanager.googleapis.com/v1/operations/cp.7661445791296502108 [none]
+[debug] [2025-01-29T05:00:04.156Z] <<< [apiv2][status] GET https://cloudresourcemanager.googleapis.com/v1/operations/cp.7661445791296502108 200
+[debug] [2025-01-29T05:00:04.156Z] <<< [apiv2][body] GET https://cloudresourcemanager.googleapis.com/v1/operations/cp.7661445791296502108 {"name":"operations/cp.7661445791296502108"}
+[debug] [2025-01-29T05:00:04.658Z] [Project Creation Poller] Retrying task index 0
+[debug] [2025-01-29T05:00:04.658Z] Checked if tokens are valid: true, expires at: 1738130252452
+[debug] [2025-01-29T05:00:04.658Z] Checked if tokens are valid: true, expires at: 1738130252452
+[debug] [2025-01-29T05:00:04.658Z] >>> [apiv2][query] GET https://cloudresourcemanager.googleapis.com/v1/operations/cp.7661445791296502108 [none]
+[debug] [2025-01-29T05:00:04.976Z] <<< [apiv2][status] GET https://cloudresourcemanager.googleapis.com/v1/operations/cp.7661445791296502108 200
+[debug] [2025-01-29T05:00:04.976Z] <<< [apiv2][body] GET https://cloudresourcemanager.googleapis.com/v1/operations/cp.7661445791296502108 {"name":"operations/cp.7661445791296502108"}
+[debug] [2025-01-29T05:00:05.977Z] [Project Creation Poller] Retrying task index 0
+[debug] [2025-01-29T05:00:05.978Z] Checked if tokens are valid: true, expires at: 1738130252452
+[debug] [2025-01-29T05:00:05.979Z] Checked if tokens are valid: true, expires at: 1738130252452
+[debug] [2025-01-29T05:00:05.979Z] >>> [apiv2][query] GET https://cloudresourcemanager.googleapis.com/v1/operations/cp.7661445791296502108 [none]
+[debug] [2025-01-29T05:00:06.308Z] <<< [apiv2][status] GET https://cloudresourcemanager.googleapis.com/v1/operations/cp.7661445791296502108 200
+[debug] [2025-01-29T05:00:06.308Z] <<< [apiv2][body] GET https://cloudresourcemanager.googleapis.com/v1/operations/cp.7661445791296502108 {"name":"operations/cp.7661445791296502108","metadata":{"@type":"type.googleapis.com/google.cloudresourcemanager.v1.ProjectCreationStatus","gettable":true}}
+[debug] [2025-01-29T05:00:08.309Z] [Project Creation Poller] Retrying task index 0
+[debug] [2025-01-29T05:00:08.310Z] Checked if tokens are valid: true, expires at: 1738130252452
+[debug] [2025-01-29T05:00:08.310Z] Checked if tokens are valid: true, expires at: 1738130252452
+[debug] [2025-01-29T05:00:08.310Z] >>> [apiv2][query] GET https://cloudresourcemanager.googleapis.com/v1/operations/cp.7661445791296502108 [none]
+[debug] [2025-01-29T05:00:09.201Z] <<< [apiv2][status] GET https://cloudresourcemanager.googleapis.com/v1/operations/cp.7661445791296502108 200
+[debug] [2025-01-29T05:00:09.201Z] <<< [apiv2][body] GET https://cloudresourcemanager.googleapis.com/v1/operations/cp.7661445791296502108 {"name":"operations/cp.7661445791296502108","metadata":{"@type":"type.googleapis.com/google.cloudresourcemanager.v1.ProjectCreationStatus","gettable":true,"ready":true},"done":true,"response":{"@type":"type.googleapis.com/google.cloudresourcemanager.v1.Project","projectNumber":"841883680464","projectId":"unique-portfolio-123","lifecycleState":"ACTIVE","name":"portfolio","createTime":"2025-01-29T05:00:05.699451Z"}}
+[debug] [2025-01-29T05:00:09.204Z] Checked if tokens are valid: true, expires at: 1738130252452
+[debug] [2025-01-29T05:00:09.204Z] Checked if tokens are valid: true, expires at: 1738130252452
+[debug] [2025-01-29T05:00:09.205Z] >>> [apiv2][query] POST https://firebase.googleapis.com/v1beta1/projects/unique-portfolio-123:addFirebase [none]
+[debug] [2025-01-29T05:00:09.847Z] <<< [apiv2][status] POST https://firebase.googleapis.com/v1beta1/projects/unique-portfolio-123:addFirebase 403
+[debug] [2025-01-29T05:00:09.847Z] <<< [apiv2][body] POST https://firebase.googleapis.com/v1beta1/projects/unique-portfolio-123:addFirebase {"error":{"code":403,"message":"The caller does not have permission","status":"PERMISSION_DENIED"}}
+[debug] [2025-01-29T05:00:09.849Z] Request to https://firebase.googleapis.com/v1beta1/projects/unique-portfolio-123:addFirebase had HTTP Error: 403, The caller does not have permission
+[debug] [2025-01-29T05:00:10.247Z] FirebaseError: Request to https://firebase.googleapis.com/v1beta1/projects/unique-portfolio-123:addFirebase had HTTP Error: 403, The caller does not have permission
+    at responseToError (/Users/sergeysafronov/.nvm/versions/node/v20.18.1/lib/node_modules/firebase-tools/lib/responseToError.js:52:12)
+    at RetryOperation._fn (/Users/sergeysafronov/.nvm/versions/node/v20.18.1/lib/node_modules/firebase-tools/lib/apiv2.js:312:77)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+[error] 
+[error] Error: Failed to add Firebase to Google Cloud Platform project. See firebase-debug.log for more info.
+[debug] [2025-01-29T05:01:17.398Z] ----------------------------------------------------------------------
+[debug] [2025-01-29T05:01:17.406Z] Command:       /Users/sergeysafronov/.nvm/versions/node/v20.18.1/bin/node /Users/sergeysafronov/.nvm/versions/node/v20.18.1/bin/firebase projects:create interactive-portfolio
+[debug] [2025-01-29T05:01:17.407Z] CLI Version:   13.29.2
+[debug] [2025-01-29T05:01:17.407Z] Platform:      darwin
+[debug] [2025-01-29T05:01:17.407Z] Node Version:  v20.18.1
+[debug] [2025-01-29T05:01:17.407Z] Time:          Wed Jan 29 2025 00:01:17 GMT-0500 (Eastern Standard Time)
+[debug] [2025-01-29T05:01:17.407Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2025-01-29T05:01:17.412Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-01-29T05:01:17.412Z] > authorizing via signed-in user (sergey.safronov268@gmail.com)
+[debug] [2025-01-29T05:01:28.986Z] Checked if tokens are valid: true, expires at: 1738130252452
+[debug] [2025-01-29T05:01:28.987Z] Checked if tokens are valid: true, expires at: 1738130252452
+[debug] [2025-01-29T05:01:28.988Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects [none]
+[debug] [2025-01-29T05:01:28.989Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects {"projectId":"interactive-portfolio","name":"wsite"}
+[debug] [2025-01-29T05:01:29.262Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects 409
+[debug] [2025-01-29T05:01:29.263Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects {"error":{"code":409,"message":"Requested entity already exists","status":"ALREADY_EXISTS"}}
+[debug] [2025-01-29T05:01:29.318Z] FirebaseError: Request to https://cloudresourcemanager.googleapis.com/v1/projects had HTTP Error: 409, Requested entity already exists
+    at responseToError (/Users/sergeysafronov/.nvm/versions/node/v20.18.1/lib/node_modules/firebase-tools/lib/responseToError.js:52:12)
+    at RetryOperation._fn (/Users/sergeysafronov/.nvm/versions/node/v20.18.1/lib/node_modules/firebase-tools/lib/apiv2.js:312:77)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+[error] 
+[error] Error: Failed to create project because there is already a project with ID interactive-portfolio. Please try again with a unique project ID.
+[debug] [2025-01-29T05:01:52.048Z] ----------------------------------------------------------------------
+[debug] [2025-01-29T05:01:52.056Z] Command:       /Users/sergeysafronov/.nvm/versions/node/v20.18.1/bin/node /Users/sergeysafronov/.nvm/versions/node/v20.18.1/bin/firebase projects:create portfolio-wsite-123
+[debug] [2025-01-29T05:01:52.056Z] CLI Version:   13.29.2
+[debug] [2025-01-29T05:01:52.056Z] Platform:      darwin
+[debug] [2025-01-29T05:01:52.056Z] Node Version:  v20.18.1
+[debug] [2025-01-29T05:01:52.056Z] Time:          Wed Jan 29 2025 00:01:52 GMT-0500 (Eastern Standard Time)
+[debug] [2025-01-29T05:01:52.056Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2025-01-29T05:01:52.061Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-01-29T05:01:52.061Z] > authorizing via signed-in user (sergey.safronov268@gmail.com)
+[debug] [2025-01-29T05:01:59.825Z] Checked if tokens are valid: true, expires at: 1738130252452
+[debug] [2025-01-29T05:01:59.825Z] Checked if tokens are valid: true, expires at: 1738130252452
+[debug] [2025-01-29T05:01:59.827Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects [none]
+[debug] [2025-01-29T05:01:59.827Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects {"projectId":"portfolio-wsite-123","name":"portfolio-wsite-123"}
+[debug] [2025-01-29T05:02:00.133Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects 200
+[debug] [2025-01-29T05:02:00.134Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects {"name":"operations/cp.8837257962064334474"}
+[debug] [2025-01-29T05:02:00.135Z] Checked if tokens are valid: true, expires at: 1738130252452
+[debug] [2025-01-29T05:02:00.135Z] Checked if tokens are valid: true, expires at: 1738130252452
+[debug] [2025-01-29T05:02:00.135Z] >>> [apiv2][query] GET https://cloudresourcemanager.googleapis.com/v1/operations/cp.8837257962064334474 [none]
+[debug] [2025-01-29T05:02:00.451Z] <<< [apiv2][status] GET https://cloudresourcemanager.googleapis.com/v1/operations/cp.8837257962064334474 200
+[debug] [2025-01-29T05:02:00.451Z] <<< [apiv2][body] GET https://cloudresourcemanager.googleapis.com/v1/operations/cp.8837257962064334474 {"name":"operations/cp.8837257962064334474"}
+[debug] [2025-01-29T05:02:00.953Z] [Project Creation Poller] Retrying task index 0
+[debug] [2025-01-29T05:02:00.955Z] Checked if tokens are valid: true, expires at: 1738130252452
+[debug] [2025-01-29T05:02:00.955Z] Checked if tokens are valid: true, expires at: 1738130252452
+[debug] [2025-01-29T05:02:00.955Z] >>> [apiv2][query] GET https://cloudresourcemanager.googleapis.com/v1/operations/cp.8837257962064334474 [none]
+[debug] [2025-01-29T05:02:01.200Z] <<< [apiv2][status] GET https://cloudresourcemanager.googleapis.com/v1/operations/cp.8837257962064334474 200
+[debug] [2025-01-29T05:02:01.201Z] <<< [apiv2][body] GET https://cloudresourcemanager.googleapis.com/v1/operations/cp.8837257962064334474 {"name":"operations/cp.8837257962064334474"}
+[debug] [2025-01-29T05:02:02.203Z] [Project Creation Poller] Retrying task index 0
+[debug] [2025-01-29T05:02:02.204Z] Checked if tokens are valid: true, expires at: 1738130252452
+[debug] [2025-01-29T05:02:02.204Z] Checked if tokens are valid: true, expires at: 1738130252452
+[debug] [2025-01-29T05:02:02.205Z] >>> [apiv2][query] GET https://cloudresourcemanager.googleapis.com/v1/operations/cp.8837257962064334474 [none]
+[debug] [2025-01-29T05:02:02.532Z] <<< [apiv2][status] GET https://cloudresourcemanager.googleapis.com/v1/operations/cp.8837257962064334474 200
+[debug] [2025-01-29T05:02:02.532Z] <<< [apiv2][body] GET https://cloudresourcemanager.googleapis.com/v1/operations/cp.8837257962064334474 {"name":"operations/cp.8837257962064334474","metadata":{"@type":"type.googleapis.com/google.cloudresourcemanager.v1.ProjectCreationStatus","gettable":true}}
+[debug] [2025-01-29T05:02:04.534Z] [Project Creation Poller] Retrying task index 0
+[debug] [2025-01-29T05:02:04.535Z] Checked if tokens are valid: true, expires at: 1738130252452
+[debug] [2025-01-29T05:02:04.535Z] Checked if tokens are valid: true, expires at: 1738130252452
+[debug] [2025-01-29T05:02:04.535Z] >>> [apiv2][query] GET https://cloudresourcemanager.googleapis.com/v1/operations/cp.8837257962064334474 [none]
+[debug] [2025-01-29T05:02:04.889Z] <<< [apiv2][status] GET https://cloudresourcemanager.googleapis.com/v1/operations/cp.8837257962064334474 200
+[debug] [2025-01-29T05:02:04.889Z] <<< [apiv2][body] GET https://cloudresourcemanager.googleapis.com/v1/operations/cp.8837257962064334474 {"name":"operations/cp.8837257962064334474","metadata":{"@type":"type.googleapis.com/google.cloudresourcemanager.v1.ProjectCreationStatus","gettable":true,"ready":true},"done":true,"response":{"@type":"type.googleapis.com/google.cloudresourcemanager.v1.Project","projectNumber":"816577039075","projectId":"portfolio-wsite-123","lifecycleState":"ACTIVE","name":"portfolio-wsite-123","createTime":"2025-01-29T05:02:01.945418Z"}}
+[debug] [2025-01-29T05:02:04.892Z] Checked if tokens are valid: true, expires at: 1738130252452
+[debug] [2025-01-29T05:02:04.892Z] Checked if tokens are valid: true, expires at: 1738130252452
+[debug] [2025-01-29T05:02:04.892Z] >>> [apiv2][query] POST https://firebase.googleapis.com/v1beta1/projects/portfolio-wsite-123:addFirebase [none]
+[debug] [2025-01-29T05:02:05.602Z] <<< [apiv2][status] POST https://firebase.googleapis.com/v1beta1/projects/portfolio-wsite-123:addFirebase 403
+[debug] [2025-01-29T05:02:05.602Z] <<< [apiv2][body] POST https://firebase.googleapis.com/v1beta1/projects/portfolio-wsite-123:addFirebase {"error":{"code":403,"message":"The caller does not have permission","status":"PERMISSION_DENIED"}}
+[debug] [2025-01-29T05:02:05.604Z] Request to https://firebase.googleapis.com/v1beta1/projects/portfolio-wsite-123:addFirebase had HTTP Error: 403, The caller does not have permission
+[debug] [2025-01-29T05:02:05.660Z] FirebaseError: Request to https://firebase.googleapis.com/v1beta1/projects/portfolio-wsite-123:addFirebase had HTTP Error: 403, The caller does not have permission
+    at responseToError (/Users/sergeysafronov/.nvm/versions/node/v20.18.1/lib/node_modules/firebase-tools/lib/responseToError.js:52:12)
+    at RetryOperation._fn (/Users/sergeysafronov/.nvm/versions/node/v20.18.1/lib/node_modules/firebase-tools/lib/apiv2.js:312:77)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+[error] 
+[error] Error: Failed to add Firebase to Google Cloud Platform project. See firebase-debug.log for more info.
