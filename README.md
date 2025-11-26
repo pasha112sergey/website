@@ -4,4 +4,4 @@ This is the repository containing all the code for my simple portfolio website. 
 
 ## https://portfolio-website-3737b.web.app
 
-The project uses simple `React`, `HTML`, `TailwindCSS`, and `JS`, and is hosted on Firebase.
+The project uses simple `React`, `HTML`, `TailwindCSS`, and `JS`, and is hosted on `Firebase`.
